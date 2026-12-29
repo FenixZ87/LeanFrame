@@ -1,8 +1,8 @@
-# LeanFrame
-LeanFrame is a recently released Minecraft performance mod, allowing for greater terrain distances and more control on the video settings overall.
-
-![Minecraft](https://img.shields.io/badge/Minecraft-26.3-green) ![Loader](https://img.shields.io/badge/Loader-Fabric-tan)
-
-[![Download Latest Release](https://img.shields.io/badge/Download-Latest_Release-238636?style=for-the-badge&logo=github)](https://github.com/FenixZ87/LeanFrame/releases/latest)
-
-*This mod was made possible with the use of artificial intelligence.*
+# LeanFrame - a Minecraft Performance Mod
+LeanFrame is a recently released Minecraft performance mod, allowing for greater terrain distances and more control over the video settings overall. It's available on the newest version of Minecraft, though older releases only have support for version 26.3
+# What does LeanFrame even do?
+LeanFrame helps improve framerate stability without the need to lower your video settings. It's made to handle:
+- Faster block entity rendering preparation,
+- Faster packed block decoding,
+- Farther render distance than 32 chunks,
+- And much more...
